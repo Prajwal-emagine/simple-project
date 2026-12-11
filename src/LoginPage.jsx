@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import Navbar from './Navbar.jsx'
 import './App.css'
 
 function LoginPage() {
@@ -8,12 +9,7 @@ function LoginPage() {
   if (isHome) {
     return (
       <main className="home-page">
-        <nav className="home-nav">
-          <span className="home-label">Home</span>
-          <button className="signout-button" onClick={() => setIsHome(false)}>
-            Sign out
-          </button>
-        </nav>
+        <Navbar onSignOut={() => setIsHome(false)} />
         <section className="welcome-card">
           <span className="welcome-icon">✦</span>
           <p className="welcome-label">YOUR SPACE, YOUR WAY</p>

@@ -186,12 +186,74 @@
     #f7f8fb;
 }
 
-.home-nav {
+.app-navbar {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 18px;
   max-width: 1080px;
   margin: 0 auto;
+  padding: 14px 18px;
+  border: 1px solid #eeedf3;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 8px 24px rgba(32, 29, 55, 0.05);
+}
+
+.navbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.navbar-actions button,
+.navbar-search button {
+  border: 0;
+  border-radius: 7px;
+  padding: 9px 12px;
+  background: transparent;
+  color: #514d60;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.navbar-actions button:hover {
+  background: #f3f1fa;
+  color: #6047b1;
+}
+
+.navbar-search {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-left: auto;
+}
+
+.navbar-search input {
+  width: 170px;
+  height: 36px;
+  padding: 0 10px;
+  border: 1px solid #e2e0e9;
+  border-radius: 7px;
+  outline: none;
+  font: inherit;
+  font-size: 12px;
+}
+
+.navbar-search input:focus {
+  border-color: #8068c8;
+  box-shadow: 0 0 0 3px rgba(112, 86, 197, 0.1);
+}
+
+.navbar-search button {
+  background: #7056c5;
+  color: #fff;
+}
+
+.navbar-search button:hover {
+  background: #6047b1;
 }
 
 .signout-button {
@@ -250,5 +312,33 @@
 
   .auth-popup {
     padding: 25px 22px;
+  }
+
+  .app-navbar {
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 12px;
+  }
+
+  .navbar-actions {
+    order: 3;
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .navbar-search {
+    order: 2;
+    flex: 1;
+    min-width: 0;
+  }
+
+  .navbar-search input {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .signout-button {
+    order: 1;
+    margin-left: auto;
   }
 }
